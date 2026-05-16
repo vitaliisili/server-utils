@@ -4,7 +4,7 @@ services:
     container_name: portainer
     restart: unless-stopped
     ports:
-      - "${PORTAINER_PORT:-9445}:9443"
+      - "${PORTAINER_PORT:-9445}:9000"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - portainer-data:/data
